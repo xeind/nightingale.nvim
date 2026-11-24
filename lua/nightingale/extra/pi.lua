@@ -38,7 +38,7 @@ function M.generate(colors)
     "mdLink": "${cyan}",
     "mdLinkUrl": "${gray}",
     "mdCode": "${blue}",
-    "mdCodeBlock": "${bg1}",
+    "mdCodeBlock": "${green}",
     "mdCodeBlockBorder": "${gray}",
     "mdQuote": "${gray}",
     "mdQuoteBorder": "${gray}",
